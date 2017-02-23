@@ -1,5 +1,5 @@
 # v0.3
-v0.1 will be released by 2017-03-31.
+v0.3 will be released by 2017-03-31.
 
 ## Features
 1. A bootstrap Express.js page lives at avocalmajority.com.
