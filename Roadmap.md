@@ -15,16 +15,17 @@ v0.3 will be released by 2017-03-31.
   1. Date created.
   1. Script.
   1. Phone number.
+1. The "call" button on a campaign page calls the campaign's phone number.
 
 # v0.5
 
 ## Features
-1. The "call" button on a campaign page calls.
+1. The outcome of a call can be recorded to the campaign with buttons.
 
 # v0.6
 
 ## Features
-1. The outcome of a call can be recorded to the campaign with buttons.
+
 
 # v0.7
 
