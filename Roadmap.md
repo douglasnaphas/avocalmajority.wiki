@@ -2,14 +2,14 @@
 v0.3 will be released by 2017-03-31.
 
 ## Features
-1. A bootstrap Express.js page lives at avocalmajority.com.
+1. A bootstrap Express.js page lives at avocalmajority.org.
 1. The landing page shows a button that says "create campaign."
 1. The "create campaign" button creates a campaign that is listed on the landing page.
 
 # v0.4
 
 ## Features
-1. Campaigns on the landing page link to campaign pages with URLs like http://avocalmajority.com/campaigns/<campaign_name>.
+1. Campaigns on the landing page link to campaign pages with URLs like http://avocalmajority.org/campaigns/<campaign_name>.
 1. The campaign page shows info about the campaign.
   1. Description.
   1. Date created.
